@@ -1,0 +1,4 @@
+Factura,Producto,Cantidad,Precio,Ciudad,Total,Encargado
+F001,Heladera,1,850000.0,La Plata,850000.0,Diego Fernández
+F002,Lavarropas,2,620000.0,La Plata,1240000.0,Diego Fernández
+F005,Horno,1,310000.0,Berisso,310000.0,Lucía Gómez
